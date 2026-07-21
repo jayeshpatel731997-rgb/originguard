@@ -1,0 +1,12 @@
+{
+  "notice": "FICTIONAL SYNTHETIC SECTOR RULES FOR DEMONSTRATION ONLY; NOT LEGAL OR CUSTOMS ADVICE.",
+  "rules": [
+    {
+      "id": "FS-SECTOR-SOLAR-001",
+      "sector": "solar_components",
+      "required_documents": ["commercial_invoice", "packing_list", "certificate_of_origin", "supplier_attestation", "bill_of_materials"],
+      "rationale": "Synthetic heightened-documentation scenario for a priority-sector workflow.",
+      "fictional": true
+    }
+  ]
+}

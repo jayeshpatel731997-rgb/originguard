@@ -1,0 +1,17 @@
+services:
+  originguard:
+    build:
+      context: .
+    image: originguard:local
+    pull_policy: never
+    ports:
+      - "8000:8000"
+    environment:
+      ORIGINGUARD_DB: /app/var/originguard.db
+      ORIGINGUARD_STATIC_DIR: /app/static
+    volumes:
+      - originguard-data:/app/var
+    restart: unless-stopped
+
+volumes:
+  originguard-data:

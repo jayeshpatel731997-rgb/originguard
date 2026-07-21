@@ -1,0 +1,21 @@
+{
+  "notice": "FICTIONAL SYNTHETIC WATCHLIST FOR DEMONSTRATION ONLY. NOT THE UFLPA ENTITY LIST.",
+  "rules": [
+    {
+      "id": "FW-ENTITY-001",
+      "match_type": "entity",
+      "match_value": "Fictional Red Mesa Fibers Ltd.",
+      "severity": "hold",
+      "rationale": "Synthetic entity match used to demonstrate an approval-gated hold.",
+      "fictional": true
+    },
+    {
+      "id": "FW-REGION-001",
+      "match_type": "region",
+      "match_value": "XZ-NORTH",
+      "severity": "hold",
+      "rationale": "Invented region code used only to exercise deterministic screening.",
+      "fictional": true
+    }
+  ]
+}
